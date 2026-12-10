@@ -56,6 +56,16 @@ The program performs the following operations:
 
 ---
 
+
+## Developed By
+
+| Details | Information |
+|---|---|
+| **Name** | BALASUBRAMANIAM L |
+| **Register Number** | 212224240020 |
+
+---
+
 ## Program
 
 ```python
@@ -201,11 +211,3 @@ Thus, histogram equalization was successfully implemented on both grayscale and 
 
 ---
 
-## Developed By
-
-| Details | Information |
-|---|---|
-| **Name** | BALASUBRAMANIAM L |
-| **Register Number** | 212224240020 |
-
----
