@@ -173,6 +173,10 @@ print("Histogram equalization completed successfully!")
 
 ![alt text](imgs/image-1.png)
 
+<img width="658" height="447" alt="image" src="https://github.com/user-attachments/assets/2d2c1709-368f-47dd-bda8-7f34c74a22b8" />
+
+<img width="612" height="432" alt="image" src="https://github.com/user-attachments/assets/bb2d4368-ca5d-4667-ad49-975717e1537d" />
+
 The output displays:
 
 - Original grayscale image.
@@ -182,7 +186,8 @@ The output displays:
 
 ### Color Image Histogram Equalization
 
-![alt text](imgs/image.png)
+<img width="476" height="439" alt="image" src="https://github.com/user-attachments/assets/7dabe999-431a-4100-bff4-2b5506863183" />
+
 ---
 
 ![alt text](imgs/image-2.png)
